@@ -6,8 +6,8 @@ I’m based in Lowell, Massachusetts. My background includes supporting classroo
 
 ## Selected work
 
-- **[Linux lab tools](https://github.com/senku91mob-ops/linux-lab-tools)** — Python utilities for comparing network interface readings and verifying recovery of encrypted test data.
-- **[Systems recovery](https://github.com/senku91mob-ops/systems-recovery)** — Two field notes on Windows storage migration and running Linux on legacy hardware.
+- **[Linux lab tools](https://github.com/davidbrito-reyes/linux-lab-tools)** — Python utilities for comparing network interface readings and verifying recovery of encrypted test data.
+- **[Systems recovery](https://github.com/davidbrito-reyes/systems-recovery)** — Two field notes on Windows storage migration and running Linux on legacy hardware.
 
 ## How I work
 
